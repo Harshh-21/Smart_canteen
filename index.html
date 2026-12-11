@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Canteen</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <strong>Smart Canteen</strong>
+    <div class="header-actions">
+      <span id="accountName" class="muted"></span>
+      <button id="trainBtn">Train forecasts</button>
+      <button id="logoutBtn" class="secondary">Sign out</button>
+    </div>
+  </header>
+  <main>
+    <nav>
+      <button class="nav active" data-view="dashboard">Dashboard</button>
+      <button class="nav" data-view="menu">Menu</button>
+      <button class="nav" data-view="sales">Sales</button>
+      <button class="nav" data-view="production">Production</button>
+      <button class="nav" data-view="waste">Waste</button>
+      <button class="nav" data-view="forecasts">Forecasts</button>
+    </nav>
+    <section id="content"><p>Loading…</p></section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

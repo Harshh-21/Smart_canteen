@@ -1,0 +1,88 @@
+{
+  "projectName": "Smart Canteen Food-Waste Planner",
+  "description": "A local, runnable Python 3.11 FastAPI and SQLite application that predicts food demand, reduces canteen waste, and provides operational planning dashboards.",
+  "services": [
+    {
+      "serviceId": "backend",
+      "serviceType": "backend",
+      "name": "FastAPI API",
+      "questions": [
+        {
+          "header": "Backend language",
+          "question": "Which backend language should the API use?",
+          "multiSelect": false,
+          "recommendedChoice": "Python",
+          "options": [
+            { "label": "Python", "description": "Required for Python 3.11, FastAPI, SQLite, and scikit-learn.", "exclusive": true }
+          ],
+          "allowFreeformInput": false,
+          "answer": "Python",
+          "status": "confirmed",
+          "rationale": "The supplied specification explicitly requires Python 3.11."
+        },
+        {
+          "header": "API framework",
+          "question": "Which backend framework should the API use?",
+          "multiSelect": false,
+          "recommendedChoice": "FastAPI",
+          "options": [
+            { "label": "Azure Functions", "description": "Not applicable because the project must remain strictly local.", "exclusive": true },
+            { "label": "FastAPI", "description": "Required custom framework for the local REST API.", "exclusive": true }
+          ],
+          "allowFreeformInput": true,
+          "answer": "FastAPI",
+          "status": "confirmed",
+          "rationale": "FastAPI is explicitly required and preserved as the custom API framework."
+        }
+      ]
+    },
+    {
+      "serviceId": "frontend",
+      "serviceType": "frontend",
+      "name": "Canteen Planner Web UI",
+      "questions": [
+        {
+          "header": "Frontend language",
+          "question": "Which frontend language should the web interface use?",
+          "multiSelect": false,
+          "recommendedChoice": "TypeScript",
+          "options": [
+            { "label": "TypeScript", "description": "Type-safe React/Vite implementation.", "exclusive": true },
+            { "label": "JavaScript", "description": "Plain JavaScript alternative.", "exclusive": true }
+          ],
+          "allowFreeformInput": false,
+          "answer": "TypeScript",
+          "status": "confirmed",
+          "rationale": "TypeScript provides safer integration with the FastAPI JSON contracts."
+        },
+        {
+          "header": "Frontend framework",
+          "question": "Which frontend framework should the web interface use?",
+          "multiSelect": false,
+          "recommendedChoice": "React",
+          "options": [
+            { "label": "React", "description": "Component-based TypeScript SPA with Vite.", "exclusive": true }
+          ],
+          "allowFreeformInput": true,
+          "answer": "React",
+          "status": "confirmed",
+          "rationale": "Sensible modern SPA assumption for the local dashboard."
+        },
+        {
+          "header": "UI features",
+          "question": "What key frontend capabilities are required?",
+          "multiSelect": false,
+          "recommendedChoice": ["dashboard", "demand planning", "menu management", "waste logging", "forecast view"],
+          "allowFreeformInput": true,
+          "answer": ["dashboard", "demand planning", "menu management", "waste logging", "forecast view"],
+          "status": "confirmed",
+          "rationale": "These capabilities implement the stated canteen planning workflow."
+        }
+      ]
+    }
+  ],
+  "dataStores": ["SQLite"],
+  "auth": "No",
+  "appType": "SPA + API",
+  "rationale": "A local SPA calls a local FastAPI API backed by SQLite; no cloud identity or Azure hosting is required."
+}
