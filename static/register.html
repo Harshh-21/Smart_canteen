@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b32">
+  <title>Create account | Smart Canteen</title>
+  <link rel="stylesheet" href="/auth.css">
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-story" aria-label="Smart Canteen">
+      <a class="brand" href="/login"><span class="brand-mark" aria-hidden="true">SC</span> SMART CANTEEN</a>
+      <div class="story-copy">
+        <span class="eyebrow">GOOD FOOD, WELL PLANNED</span>
+        <h1>Make every<br>portion count.</h1>
+        <p>Join your team in making informed decisions for a more efficient, sustainable canteen.</p>
+        <div class="story-stat"><span aria-hidden="true">✦</span><span>One workspace for your canteen operations.</span></div>
+      </div>
+      <span class="story-orbit orbit-one" aria-hidden="true"></span>
+      <span class="story-orbit orbit-two" aria-hidden="true"></span>
+      <span class="story-leaf" aria-hidden="true">✳</span>
+      <div class="story-footer">SMARTER SERVICE · LESS FOOD WASTE</div>
+    </section>
+    <section class="auth-panel">
+      <div class="auth-card register-card">
+        <div class="mobile-brand"><span class="brand-mark" aria-hidden="true">SC</span> SMART CANTEEN</div>
+        <span class="eyebrow">GET STARTED</span>
+        <h2>Create your account</h2>
+        <p class="form-intro">Set up your personal workspace access.</p>
+        <form id="registerForm" novalidate>
+          <label for="fullName">Full name</label>
+          <input id="fullName" name="full_name" type="text" autocomplete="name" maxlength="120" placeholder="Your full name" required>
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@canteen.com" required>
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" autocomplete="username" minlength="3" maxlength="32" pattern="[A-Za-z0-9_.\-]+" placeholder="Choose a username" required>
+          <label for="registerPassword">Password</label>
+          <div class="password-wrap">
+            <input id="registerPassword" name="password" type="password" autocomplete="new-password" minlength="8" maxlength="128" placeholder="At least 8 characters" required>
+            <button class="password-toggle" type="button" aria-label="Show password" aria-pressed="false">Show</button>
+          </div>
+          <label for="confirmPassword">Confirm password</label>
+          <div class="password-wrap">
+            <input id="confirmPassword" name="confirm_password" type="password" autocomplete="new-password" minlength="8" maxlength="128" placeholder="Enter your password again" required>
+            <button class="password-toggle" type="button" aria-label="Show password" aria-pressed="false">Show</button>
+          </div>
+          <p class="notice error-notice" id="registerError" role="alert" hidden></p>
+          <p class="notice success" id="registerSuccess" role="status" hidden></p>
+          <button class="submit-button" type="submit">Create account <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="auth-switch">Already have an account? <a href="/login">Sign in</a></p>
+        <p class="local-note"><span aria-hidden="true">●</span> Your data stays on this device.</p>
+      </div>
+    </section>
+  </main>
+  <script src="/auth.js"></script>
+</body>
+</html>

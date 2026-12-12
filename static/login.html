@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b32">
+  <title>Sign in | Smart Canteen</title>
+  <link rel="stylesheet" href="/auth.css">
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-story" aria-label="Smart Canteen">
+      <a class="brand" href="/login"><span class="brand-mark" aria-hidden="true">SC</span> SMART CANTEEN</a>
+      <div class="story-copy">
+        <span class="eyebrow">A better way to serve</span>
+        <h1>Plan smarter.<br>Waste less.</h1>
+        <p>Bring your menu, daily operations, and demand forecasts together in one thoughtful workspace.</p>
+        <div class="story-stat"><span aria-hidden="true">✦</span><span>Fresh insights for a more sustainable kitchen.</span></div>
+      </div>
+      <span class="story-orbit orbit-one" aria-hidden="true"></span>
+      <span class="story-orbit orbit-two" aria-hidden="true"></span>
+      <span class="story-leaf" aria-hidden="true">✳</span>
+      <div class="story-footer">SMARTER SERVICE · LESS FOOD WASTE</div>
+    </section>
+    <section class="auth-panel">
+      <div class="auth-card">
+        <div class="mobile-brand"><span class="brand-mark" aria-hidden="true">SC</span> SMART CANTEEN</div>
+        <span class="eyebrow">WELCOME BACK</span>
+        <h2>Sign in to your account</h2>
+        <p class="form-intro">Your canteen workspace is ready when you are.</p>
+        <p class="notice success" id="registeredMessage" role="status" hidden>Your account is ready. Sign in to continue.</p>
+        <form id="loginForm" novalidate>
+          <label for="identifier">Email address or username</label>
+          <input id="identifier" name="identifier" type="text" autocomplete="username" placeholder="you@canteen.com" required>
+          <label for="password">Password</label>
+          <div class="password-wrap">
+            <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+            <button class="password-toggle" type="button" aria-label="Show password" aria-pressed="false">Show</button>
+          </div>
+          <div class="form-options">
+            <label class="check-label"><input name="remember_me" type="checkbox"> <span>Remember me</span></label>
+            <a href="#forgot-password" id="forgotLink">Forgot password?</a>
+          </div>
+          <p class="notice" id="forgotNotice" role="status" hidden>Password recovery is managed by your canteen administrator. Please contact them for help.</p>
+          <p class="notice error-notice" id="loginError" role="alert" hidden></p>
+          <button class="submit-button" type="submit">Sign in <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="auth-switch">New to Smart Canteen? <a href="/register">Create an account</a></p>
+        <p class="local-note"><span aria-hidden="true">●</span> Your data stays on this device.</p>
+      </div>
+    </section>
+  </main>
+  <script src="/auth.js"></script>
+</body>
+</html>

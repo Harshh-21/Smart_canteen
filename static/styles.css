@@ -1,0 +1,20 @@
+:root { --ink:#17324d; --green:#1f7a5a; --cream:#f6f3ea; --line:#d8dfd8; --red:#b5523a; }
+* { box-sizing:border-box; } body { margin:0; background:var(--cream); color:var(--ink); font-family:Segoe UI, sans-serif; }
+header { height:64px; display:flex; align-items:center; justify-content:space-between; padding:0 24px; background:white; border-bottom:1px solid var(--line); }
+main { display:grid; grid-template-columns:180px 1fr; min-height:calc(100vh - 64px); }
+nav { display:flex; flex-direction:column; gap:6px; padding:16px; background:#eef3ed; }
+nav button { border:0; background:transparent; padding:10px 12px; text-align:left; border-radius:8px; cursor:pointer; color:var(--ink); }
+nav button.active { background:var(--green); color:white; }
+#content { padding:24px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px; }
+.card { background:white; border:1px solid var(--line); border-radius:12px; padding:16px; box-shadow:0 3px 12px rgba(23,50,77,.05); }
+.value { font-size:28px; font-weight:700; } form { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:10px; margin-bottom:16px; }
+input,select,button { font:inherit; } input,select { padding:9px; border:1px solid var(--line); border-radius:7px; background:white; }
+button { border:0; border-radius:7px; background:var(--green); color:white; padding:9px 12px; cursor:pointer; }
+table { width:100%; border-collapse:collapse; background:white; } th,td { text-align:left; padding:10px; border-bottom:1px solid var(--line); }
+.error { color:var(--red); } .muted { color:#667; } @media(max-width:700px){ main{grid-template-columns:1fr} nav{flex-direction:row;overflow:auto} nav button{white-space:nowrap}}
+.secondary { background:#edf2f7; color:var(--ink); }
+.danger { background:var(--red); }
+.forecast-card { margin-bottom:16px; overflow-x:auto; }
+.header-actions { display:flex; align-items:center; gap:10px; }
+@media(max-width:520px){ header{padding:0 12px} .header-actions{gap:6px} #accountName{display:none} header button{padding:8px;font-size:12px} }
